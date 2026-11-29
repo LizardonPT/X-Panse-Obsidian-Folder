@@ -1,0 +1,229 @@
+{
+  "main": {
+    "id": "ac160a5201ab50e8",
+    "type": "split",
+    "children": [
+      {
+        "id": "8c6171f45516ba42",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7c77db76400af88a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Asteroids.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Asteroids"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e654eb8329fff665",
+    "type": "split",
+    "children": [
+      {
+        "id": "ac427d9faffcaabb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "558ed46aa7e347a2",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "6d00156aa909999b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "2da65fb037582398",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "9e54adbf591d4be4",
+    "type": "split",
+    "children": [
+      {
+        "id": "8ed95cad84b21731",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "85e85206ad8b48a4",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "81900be3f9f170c0",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Documents/Story.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links Externos"
+            }
+          },
+          {
+            "id": "736ae2e6abfeffd1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "fe60507c0d65750d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "9fc8b30fd28b7e4d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Documents/Story.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Índice"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "558ed46aa7e347a2",
+  "lastOpenFiles": [
+    "Documents/Game Design Document",
+    "Documents/Tech Document",
+    "Documents/Game Design Document/Mission Design Documents/Proof of Concept Mission(s).md",
+    "UI.md",
+    "Resources.md",
+    "Player.md",
+    "Asteroids.md",
+    "Documents/Game Design Document/Weapons/Ray Gun.md",
+    "Documents/Game Design Document/Weapons/Overheat.md",
+    "Documents/Game Design Document/Weapons/Cooldown.md",
+    "Documents/Game Design Document/Weapons/Blaster.md",
+    "Documents/Game Design Document/Upgrades/Extended Heat Capacity.md",
+    "Documents/Game Design Document/Upgrades/Fire Rate.md",
+    "Documents/Game Design Document/Upgrades/Damage.md",
+    "Documents/Game Design Document/Mission Design Documents/Mission elements/Companion.md",
+    "Documents/Game Design Document/Mission Design Documents/Mission elements/Countdown.md",
+    "Documents/Game Design Document/Mission Design Documents/Mission elements/Objective.md",
+    "Documents/Game Design Document/Mission Design Documents/Mission elements/Score.md",
+    "Documents/Game Design Document/Mission Design Documents/Mission Types/Secondary Missions/Rescue Mission.md",
+    "Documents/Game Design Document/Mission Design Documents/Mission Types/Secondary Missions/Planet Liberation.md",
+    "Documents/Game Design Document/Mission Design Documents/Mission Types/Secondary Missions/Freighter assault.md",
+    "Documents/Game Design Document/Mission Design Documents/Mission Types/Secondary Missions/Escort Missions.md",
+    "Documents/Game Design Document/Mission Design Documents/Mission Types/Secondary Missions/Escort Mission.md",
+    "Documents/Game Design Document/Mission Design Documents/Mission Types/Secondary Missions/Dominion Zone.md",
+    "Documents/Game Design Document/Mission Design Documents/Mission Types/Secondary Missions/Asteroid resource gathering.md",
+    "Documents/Game Design Document/Mission Design Documents/Mission Types/Main Missions/Mission 1.md",
+    "Documents/Game Design Document/Mission Design Documents/Mission Types/Main Missions/Mission 0.md",
+    "Untitled.base",
+    "Documents/Game Design Document/Upgrades",
+    "Documents/Game Design Document/Weapons",
+    "Documents/Game Design Document/Enemies",
+    "Documents/Game Design Document/Mission Design Documents/Mission elements",
+    "Documents/Game Design Document/Mission Design Documents/Mission Types/Secondary Missions",
+    "Documents/Game Design Document/World Building",
+    "Documents/Game Design Document/Mission Design Documents/Mission Types/Main Missions",
+    "Documents/Game Design Document/Mission Design Documents/Mission Types"
+  ]
+}
