@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "8c6171f45516ba42",
+        "id": "d12ac216e0769bc4",
         "type": "tabs",
         "children": [
           {
-            "id": "7c77db76400af88a",
+            "id": "51e5b3b05c2a69e2",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Asteroids.md",
+                "file": "Documents/Tech Document/04 Workflows/Builds and Deployment.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Asteroids"
+              "title": "Builds and Deployment"
             }
           }
         ]
@@ -46,7 +46,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "Explorador de ficheiros"
             }
           },
           {
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:decisions",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -63,7 +63,7 @@
                 "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
-              "title": "Search"
+              "title": "Procurar"
             }
           },
           {
@@ -178,52 +178,52 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "switcher:Abrir Quick Switcher": false,
+      "graph:Abrir Visualização de diagrama de grafo": false,
+      "canvas:Criar novo Canvas": false,
+      "daily-notes:Abrir nota de hoje": false,
+      "templates:Inserir templates": false,
+      "command-palette:Abrir paleta de comando": false,
+      "bases:Criar nova base": false
     }
   },
-  "active": "558ed46aa7e347a2",
+  "active": "51e5b3b05c2a69e2",
   "lastOpenFiles": [
+    "Documents/Tech Document/04 Workflows/Source Zip.md",
+    "Documents/Tech Document/01 Team/Team and Responsibilities.md",
+    "Documents/Tech Document/08 Risks and Limitations/Risks and Limitations.md",
+    "ADR-004 Two Weapon Systems.md",
+    "Documents/Tech Document/08 Risks and Limitations",
+    "Documents/Tech Document/Risks and Limitations/Risks and Limitations.md",
+    "Documents/Tech Document/Risks and Limitations",
+    "Documents/Tech Document/09 Maintenance/Documentation Maintenance.md",
+    "Documents/Tech Document/09 Maintenance",
+    "Documents/Tech Document/09 Manutenção/Manutenção da Documentação.md",
+    "Documents/Tech Document/09 Manutenção/Documentation Maintenance.md",
+    "Documents/Tech Document/08 Riscos e Limitações/Riscos e Limitações.md",
+    "Documents/Tech Document/08 Riscos e Limitações/Risks and Limitations.md",
+    "Documents/Tech Document/07 Decisions/Editor Tool.md",
+    "Documents/Tech Document/Templates/Template ADR.md",
+    "Documents/Tech Document/07 Decisions/Data-Driven Architecture.md",
+    "Documents/Tech Document/07 Decisions/Two Weapon Systems.md",
+    "Documents/Tech Document/07 Decisions/FSM with Steering.md",
+    "Documents/Tech Document/07 Decisions/Decisions and Trade-offs.md",
+    "Documents/Tech Document/06 Tools and Tests/Game Tools (Editor).md",
+    "Documents/Tech Document/06 Tools and Tests/Testing and Validation.md",
+    "Documentation Maintenance.md",
+    "Documents/Tech Document/00 Home/Tech Document.md",
+    "Documents/Tech Document/Templates/Template Workflow.md",
+    "file:D:/Filipe/Desktop/X-Panse_Technical_Documentation_EN/X-Panse_Technical_Documentation_EN/3D Assets and Animations.md",
+    "Documents/Game Design Document/Enemies/Basic Enemy.md",
+    "Asteroids.md",
+    "Player.md",
+    "Documents/Tech Document/02 Arquitetura/Packages e Plugins.md",
     "Documents/Game Design Document",
     "Documents/Tech Document",
-    "Documents/Game Design Document/Mission Design Documents/Proof of Concept Mission(s).md",
-    "UI.md",
-    "Resources.md",
-    "Player.md",
-    "Asteroids.md",
-    "Documents/Game Design Document/Weapons/Ray Gun.md",
-    "Documents/Game Design Document/Weapons/Overheat.md",
-    "Documents/Game Design Document/Weapons/Cooldown.md",
-    "Documents/Game Design Document/Weapons/Blaster.md",
-    "Documents/Game Design Document/Upgrades/Extended Heat Capacity.md",
-    "Documents/Game Design Document/Upgrades/Fire Rate.md",
-    "Documents/Game Design Document/Upgrades/Damage.md",
-    "Documents/Game Design Document/Mission Design Documents/Mission elements/Companion.md",
-    "Documents/Game Design Document/Mission Design Documents/Mission elements/Countdown.md",
-    "Documents/Game Design Document/Mission Design Documents/Mission elements/Objective.md",
-    "Documents/Game Design Document/Mission Design Documents/Mission elements/Score.md",
-    "Documents/Game Design Document/Mission Design Documents/Mission Types/Secondary Missions/Rescue Mission.md",
-    "Documents/Game Design Document/Mission Design Documents/Mission Types/Secondary Missions/Planet Liberation.md",
-    "Documents/Game Design Document/Mission Design Documents/Mission Types/Secondary Missions/Freighter assault.md",
-    "Documents/Game Design Document/Mission Design Documents/Mission Types/Secondary Missions/Escort Missions.md",
-    "Documents/Game Design Document/Mission Design Documents/Mission Types/Secondary Missions/Escort Mission.md",
-    "Documents/Game Design Document/Mission Design Documents/Mission Types/Secondary Missions/Dominion Zone.md",
-    "Documents/Game Design Document/Mission Design Documents/Mission Types/Secondary Missions/Asteroid resource gathering.md",
-    "Documents/Game Design Document/Mission Design Documents/Mission Types/Main Missions/Mission 1.md",
-    "Documents/Game Design Document/Mission Design Documents/Mission Types/Main Missions/Mission 0.md",
     "Untitled.base",
     "Documents/Game Design Document/Upgrades",
     "Documents/Game Design Document/Weapons",
     "Documents/Game Design Document/Enemies",
-    "Documents/Game Design Document/Mission Design Documents/Mission elements",
-    "Documents/Game Design Document/Mission Design Documents/Mission Types/Secondary Missions",
-    "Documents/Game Design Document/World Building",
-    "Documents/Game Design Document/Mission Design Documents/Mission Types/Main Missions",
-    "Documents/Game Design Document/Mission Design Documents/Mission Types"
+    "Documents/Game Design Document/Mission Design Documents/Mission elements"
   ]
 }
