@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Documents/Tech Document/04 Workflows/Builds and Deployment.md",
+                "file": "Documents/Game Design Document/World Building/A.I.D..md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Builds and Deployment"
+              "title": "A.I.D."
             }
           }
         ]
@@ -46,7 +46,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Explorador de ficheiros"
+              "title": "Files"
             }
           },
           {
@@ -178,17 +178,27 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Abrir Quick Switcher": false,
-      "graph:Abrir Visualização de diagrama de grafo": false,
-      "canvas:Criar novo Canvas": false,
-      "daily-notes:Abrir nota de hoje": false,
-      "templates:Inserir templates": false,
-      "command-palette:Abrir paleta de comando": false,
-      "bases:Criar nova base": false
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
     }
   },
   "active": "51e5b3b05c2a69e2",
   "lastOpenFiles": [
+    "Documents/Game Design Document/World Building/Story.md",
+    "Documents/Game Design Document/World Building/Super Pilots.md",
+    "Documents/Game Design Document/Project Overview/Synopsis.md",
+    "Documents/Game Design Document/World Building/X-Panse.md",
+    "Documents/Game Design Document/World Building/A.I.D..md",
+    "Documents/Game Design Document/Project Overview/Project Description.md",
+    "Asteroids.md",
+    "Player.md",
+    "Documents/Game Design Document/Project Overview",
+    "Documents/Tech Document/04 Workflows/Builds and Deployment.md",
     "Documents/Tech Document/04 Workflows/Source Zip.md",
     "Documents/Tech Document/01 Team/Team and Responsibilities.md",
     "Documents/Tech Document/08 Risks and Limitations/Risks and Limitations.md",
@@ -209,21 +219,11 @@
     "Documents/Tech Document/07 Decisions/FSM with Steering.md",
     "Documents/Tech Document/07 Decisions/Decisions and Trade-offs.md",
     "Documents/Tech Document/06 Tools and Tests/Game Tools (Editor).md",
-    "Documents/Tech Document/06 Tools and Tests/Testing and Validation.md",
-    "Documentation Maintenance.md",
-    "Documents/Tech Document/00 Home/Tech Document.md",
-    "Documents/Tech Document/Templates/Template Workflow.md",
-    "file:D:/Filipe/Desktop/X-Panse_Technical_Documentation_EN/X-Panse_Technical_Documentation_EN/3D Assets and Animations.md",
-    "Documents/Game Design Document/Enemies/Basic Enemy.md",
-    "Asteroids.md",
-    "Player.md",
-    "Documents/Tech Document/02 Arquitetura/Packages e Plugins.md",
     "Documents/Game Design Document",
     "Documents/Tech Document",
     "Untitled.base",
     "Documents/Game Design Document/Upgrades",
     "Documents/Game Design Document/Weapons",
-    "Documents/Game Design Document/Enemies",
-    "Documents/Game Design Document/Mission Design Documents/Mission elements"
+    "Documents/Game Design Document/Enemies"
   ]
 }
