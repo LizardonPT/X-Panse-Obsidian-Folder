@@ -1,30 +1,24 @@
 {
   "main": {
-    "id": "ac160a5201ab50e8",
+    "id": "f74d9558370d8582",
     "type": "split",
     "children": [
       {
-        "id": "d12ac216e0769bc4",
+        "id": "6e46a2c9c789ea87",
         "type": "tabs",
         "children": [
           {
-            "id": "51e5b3b05c2a69e2",
+            "id": "b4cd22a660f06e00",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Documents/Game Design Document/World Building/A.I.D..md",
+                "file": "Documents/Game Design Document/Gameplay Systems/Upgrade system/Selected upgrades list.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "A.I.D.",
-                "file": "Documents/Tech Document/00 Home/Tech Document.md",
-                "mode": "preview",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "Tech Document"
+              "title": "Selected upgrades list"
             }
           }
         ]
@@ -33,15 +27,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "e654eb8329fff665",
+    "id": "ab801df03e3bbe5d",
     "type": "split",
     "children": [
       {
-        "id": "ac427d9faffcaabb",
+        "id": "6c843e022e1507e0",
         "type": "tabs",
         "children": [
           {
-            "id": "558ed46aa7e347a2",
+            "id": "14af5a82388bf252",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -56,12 +50,12 @@
             }
           },
           {
-            "id": "6d00156aa909999b",
+            "id": "d2f4f1577f926099",
             "type": "leaf",
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:decisions",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -69,11 +63,11 @@
                 "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
-              "title": "Procurar"
+              "title": "Search"
             }
           },
           {
-            "id": "2da65fb037582398",
+            "id": "0863e162068d9933",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -82,7 +76,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-bookmark",
-              "title": "Marcadores"
+              "title": "Bookmarks"
             }
           }
         ]
@@ -92,19 +86,20 @@
     "width": 300
   },
   "right": {
-    "id": "9e54adbf591d4be4",
+    "id": "9cca886a85deeeb2",
     "type": "split",
     "children": [
       {
-        "id": "8ed95cad84b21731",
+        "id": "5e2959661198edd6",
         "type": "tabs",
         "children": [
           {
-            "id": "85e85206ad8b48a4",
+            "id": "e50d32fe18d7503a",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Documents/Tech Document/02 Architecture/Code Patterns.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,21 +113,21 @@
             }
           },
           {
-            "id": "81900be3f9f170c0",
+            "id": "ae830f890fca02b8",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Documents/Story.md",
+                "file": "Documents/Tech Document/02 Architecture/Code Patterns.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Links Externos"
+              "title": "Outgoing links"
             }
           },
           {
-            "id": "736ae2e6abfeffd1",
+            "id": "8e1be13a5d5c0258",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -143,11 +138,11 @@
                 "searchQuery": ""
               },
               "icon": "lucide-tags",
-              "title": "Etiquetas"
+              "title": "Tags"
             }
           },
           {
-            "id": "fe60507c0d65750d",
+            "id": "92fc1cf2c2167f8a",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -157,22 +152,22 @@
                 "searchQuery": ""
               },
               "icon": "lucide-archive",
-              "title": "Todas as propriedades"
+              "title": "All properties"
             }
           },
           {
-            "id": "9fc8b30fd28b7e4d",
+            "id": "31dfd8407a1471dd",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "Documents/Story.md",
+                "file": "Documents/Tech Document/02 Architecture/Code Patterns.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Índice"
+              "title": "Outline"
             }
           }
         ]
@@ -193,64 +188,41 @@
       "bases:Create new base": false
     }
   },
-  "active": "51e5b3b05c2a69e2",
+  "active": "b4cd22a660f06e00",
   "lastOpenFiles": [
-    "Documents/Game Design Document/World Building/Story.md",
-    "Documents/Game Design Document/World Building/Super Pilots.md",
-    "Documents/Game Design Document/Project Overview/Synopsis.md",
-    "Documents/Game Design Document/World Building/X-Panse.md",
-    "Documents/Game Design Document/World Building/A.I.D..md",
-    "Documents/Game Design Document/Project Overview/Project Description.md",
-    "Asteroids.md",
+    "Documents/Game Design Document/Gameplay Systems/Upgrade system/Permanent upgrades list.md",
+    "Documents/Game Design Document/Gameplay Systems/Upgrade system/Selected upgrades list.md",
     "Player.md",
-    "Documents/Game Design Document/Project Overview",
-    "Documents/Tech Document/04 Workflows/Builds and Deployment.md",
-    "Documents/Tech Document/04 Workflows/Source Zip.md",
-    "Documents/Tech Document/01 Team/Team and Responsibilities.md",
+    "Resources.md",
+    "UI.md",
+    "Documents/Game Design Document/Gameplay Systems/Upgrade system/Weapons upgrades/Fire Rate.md",
+    "Documents/Game Design Document/Gameplay Systems/Upgrade system/Weapons upgrades/Extended Heat Capacity.md",
+    "Documents/Game Design Document/Gameplay Systems/Upgrade system/Weapons upgrades/Damage.md",
+    "Documents/Game Design Document/Gameplay Systems/Upgrade system/Upgrades.md",
+    "Documents/Game Design Document/Gameplay Systems/Upgrade system/Selected upgrades/Invisibility.md",
+    "Documents/Game Design Document/Gameplay Systems/Upgrade system/Selected upgrades/Evasive flares.md",
+    "Documents/Game Design Document/Gameplay Systems/Upgrade system/Selected upgrades/Shield.md",
+    "Documents/Game Design Document/Gameplay Systems/Upgrade system/Selected upgrades/Each individual weapon.md",
+    "Documents/Game Design Document/Gameplay Systems/Upgrade system/Selected upgrades/Satellite support.md",
+    "Documents/Game Design Document/Gameplay Systems/Upgrade system/Selected upgrades",
+    "Documents/Game Design Document/Gameplay Systems/Upgrade system/Permanent upgrades/Extra weapon slot.md",
+    "Documents/Game Design Document/Gameplay Systems/Upgrade system/Permanent upgrades",
+    "Documents/Game Design Document/Combat/Weapons/Ray Gun.md",
+    "Documents/Game Design Document/Gameplay Systems/Upgrade system",
+    "Documents/Game Design Document/Gameplay Systems",
+    "Documents/Game Design Document/Combat/Weapons/Blaster.md",
+    "Documents/Game Design Document/Combat/Combat elements/Overheat.md",
+    "Documents/Game Design Document/Combat/Combat elements/Cooldown.md",
+    "Documents/Game Design Document/Combat/Combat elements",
+    "Documents/Game Design Document/Movement.md",
+    "Documents/Game Design Document/Combat",
+    "Attachments/Rolls.gif",
+    "Attachments",
+    "Documents/Game Design Document/Camera.md",
+    "Documents/Game Design Document/Game loop.md",
     "Documents/Tech Document/02 Architecture/Code Patterns.md",
-    "Documents/Tech Document/02 Architecture/Folders and Modules.md",
-    "Documents/Tech Document/02 Architecture/Main Game Flow.md",
-    "Documents/Tech Document/02 Architecture/Overview.md",
-    "Documents/Tech Document/02 Architecture/Packages and Plugins.md",
-    "Documents/Tech Document/02 Architecture/Pending Migrations.md",
-    "Documents/Tech Document/02 Architecture/Systems and Communication.md",
-    "Documents/Tech Document/03 Onboarding/Environment Setup.md",
-    "Documents/Tech Document/03 Onboarding/How to Run the Project.md",
-    "Documents/Tech Document/03 Onboarding/Where to Find Things.md",
-    "Documents/Tech Document/04 Workflows/3D Assets and Animations.md",
-    "Documents/Tech Document/04 Workflows/Balancing.md",
-    "Documents/Tech Document/04 Workflows/Builds and Deployment.md",
-    "Documents/Tech Document/04 Workflows/New Enemy.md",
-    "Documents/Tech Document/04 Workflows/New Level or Arena.md",
-    "Documents/Tech Document/04 Workflows/New Weapons and Abilities.md",
-    "Documents/Tech Document/04 Workflows/Playtests and Feedback.md",
-    "Documents/Tech Document/04 Workflows/Reporting Bugs.md",
-    "Documents/Tech Document/04 Workflows/Sounds and Events.md",
-    "Documents/Tech Document/04 Workflows/Source Zip.md",
-    "Documents/Tech Document/04 Workflows/Submitting Changes.md",
-    "Documents/Tech Document/05 Conventions/Asset Organization.md",
-    "Documents/Tech Document/05 Conventions/Code and Naming Conventions.md",
-    "Documents/Tech Document/05 Conventions/Code Writing Guide.md",
-    "Documents/Tech Document/05 Conventions/Version Control.md",
-    "Documents/Tech Document/08 Risks and Limitations",
-    "Documents/Tech Document/Risks and Limitations",
-    "Documents/Tech Document/09 Maintenance",
-    "Documents/Tech Document/09 Manutenção/Manutenção da Documentação.md",
-    "Documents/Tech Document/09 Manutenção/Documentation Maintenance.md",
-    "Documents/Tech Document/08 Riscos e Limitações/Riscos e Limitações.md",
-    "Documents/Tech Document/08 Riscos e Limitações/Risks and Limitations.md",
-    "Documents/Tech Document/07 Decisions/Editor Tool.md",
-    "Documents/Tech Document/Templates/Template ADR.md",
-    "Documents/Tech Document/07 Decisions/Data-Driven Architecture.md",
-    "Documents/Tech Document/07 Decisions/Two Weapon Systems.md",
-    "Documents/Tech Document/07 Decisions/FSM with Steering.md",
-    "Documents/Tech Document/07 Decisions/Decisions and Trade-offs.md",
-    "Documents/Tech Document/06 Tools and Tests/Game Tools (Editor).md",
-    "Documents/Game Design Document",
-    "Documents/Tech Document",
-    "Untitled.base",
-    "Documents/Game Design Document/Upgrades",
-    "Documents/Game Design Document/Weapons",
-    "Documents/Game Design Document/Enemies"
+    "Documents/Tech Document/01 Team/Team and Responsibilities.md",
+    "Documents/Tech Document/00 Home/Tech Document.md",
+    "Documents/Game Design Document/World Building/A.I.D..md"
   ]
 }
